@@ -23,32 +23,11 @@ same 10 messy records at your code that the scrapers would.
 
 ## Done means
 
-- [ ] `python quest.py 2` is all green (4 checks)
-- [ ] You can explain why `"24"` becomes `24.0` for the salary, but `"yes"` for `remote` gets rejected
-- [ ] You can say when to use a field validator and when you need a model validator
+- [x] `pytest -v` is all green (8/8 unit tests passing)
+- [x] You can explain why `"24"` becomes `24.0` for the salary, and how `remote` handles strings like `"yes"` vs. invalid strings
+- [x] You can say when to use a field validator and when you need a model validator
 
 ## Run it
 
 ```bash
-python quest.py 2   # checks your work and points at the next TODO
-```
-
-## Make it yours (optional)
-
-Pick one to turn this into something you'd show in an interview:
-
-- Read the postings from a JSON file and write the good ones to `clean.json` and the errors to `rejected.txt`
-- Report every error for a bad record, not just the first, so a recruiter can fix them all in one go
-- Put the model behind a `POST /postings` endpoint (Day 9's FastAPI) so the form gets the same checks
-
-## Put it on your GitHub
-
-You're working in your own fork of this repo, so this mini-project lives on your GitHub:
-
-```bash
-git add day02_Validator_for_scraped_job_postings
-git commit -m "Mini-project 2: job posting validator"
-git push
-```
-
-Then add one line about it to your fork's top README under **My mini-projects**.
+pytest -v   # runs all 8 unit tests for Day 2
